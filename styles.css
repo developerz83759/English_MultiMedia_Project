@@ -1,0 +1,148 @@
+/* Clean, Modern Gaming Blog Theme */
+:root {
+  --bg-color: #0f172a; /* Dark blue/slate background */
+  --text-main: #cbd5e1; /* Light grey text for readability */
+  --text-heading: #f8fafc; /* Bright white for headings */
+  --accent: #38bdf8; /* Gamer Neon Cyan accent */
+  --sidebar-bg: #1e293b; /* Slightly lighter box for sidebar */
+}
+
+body {
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  line-height: 1.7;
+  margin: 0;
+  padding: 0;
+}
+
+/* Centers the blog on the page */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Header Styling */
+.blog-header {
+  background-color: #020617;
+  padding: 20px 0;
+  border-bottom: 3px solid var(--accent);
+}
+
+.blog-header h1 {
+  color: var(--accent);
+  margin: 0;
+  font-size: 1.8rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+/* This creates the Side-by-Side layout */
+.blog-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin-top: 40px;
+}
+
+.blog-main {
+  flex: 2; /* Takes up 2/3 of the space */
+  min-width: 300px;
+}
+
+.blog-sidebar {
+  flex: 1; /* Takes up 1/3 of the space */
+  min-width: 250px;
+}
+
+/* Blog Post Styling */
+.post-title {
+  color: var(--text-heading);
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  line-height: 1.2;
+}
+
+.post-meta {
+  color: #94a3b8;
+  font-size: 0.9rem;
+  margin-bottom: 25px;
+  border-bottom: 1px solid #334155;
+  padding-bottom: 15px;
+}
+
+/* Makes your uploaded image look professional */
+.featured-image {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 30px;
+  border: 2px solid #334155;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+
+.post-content h2 {
+  color: var(--text-heading);
+  margin-top: 40px;
+  border-left: 4px solid var(--accent);
+  padding-left: 10px;
+}
+
+.post-content p {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+}
+
+/* Highlights your "Best Solution" to draw the reader's eye */
+.highlight-box {
+  background-color: rgba(56, 189, 248, 0.08);
+  border: 1px solid var(--accent);
+  border-radius: 8px;
+  padding: 25px;
+  margin: 35px 0;
+}
+
+.highlight-box h2 {
+  margin-top: 0;
+  border: none;
+  padding: 0;
+  color: var(--accent);
+}
+
+/* Sidebar FAQ Styling */
+.widget {
+  background-color: var(--sidebar-bg);
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+}
+
+.widget h3 {
+  color: var(--text-heading);
+  margin-top: 0;
+  border-bottom: 2px solid var(--accent);
+  padding-bottom: 10px;
+}
+
+dl dt {
+  font-weight: bold;
+  color: var(--accent);
+  margin-top: 20px;
+}
+
+dl dd {
+  margin-left: 0;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  font-size: 0.95rem;
+}
+
+/* Footer */
+.blog-footer {
+  text-align: center;
+  padding: 30px;
+  margin-top: 50px;
+  background-color: #020617;
+  color: #64748b;
+  border-top: 1px solid #334155;
+}
